@@ -1,0 +1,27 @@
+aid: tramasalud-uy
+name: Trama
+description: 'Trama is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/tramasalud-uy/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-27'
+modified: '2026-12-27'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://tramasalud.uy
+- type: Documentation
+  url: https://tramasalud.uy/api/openapi.json
+x-submission-notes: Base https://tramasalud.uy, no auth, Spanish; MCP https://tramasalud.uy/mcp (io.github.eduair94/trama).
+x-submission-probe: api/openapi.json (13 paths), /desarrolladores, llms.txt 200; /mcp 405
